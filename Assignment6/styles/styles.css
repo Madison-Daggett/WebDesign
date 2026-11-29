@@ -17,6 +17,15 @@ img {
     height: auto;
 }
 
+/* accessibility */
+
+a:focus,
+button:focus,
+input:focus {
+  outline: 2px solid #4a90e2;
+  outline-offset: 2px;
+}
+
 /* Fonts */
 
 h1 {
