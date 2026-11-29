@@ -61,20 +61,27 @@ h2 {
     padding: 25px 20px;
     z-index: 1000;
     border: none;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
 .header-image {
-    width: 800px;
-    height: 200px;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
     padding: 1px;
     object-fit: contain;
+    flex: 1 1 300px;
+    min-width: 0;
 }
 
 .header-logo {
-    width: 100px;
-    height: 100px;
+    width: 100%;
+    max-width: 70px;
+    height: auto;
     padding: 5px;
     object-fit: contain;
+    flex: 1 1 100px;
 }
 
 /* Nav Bar Styling */
