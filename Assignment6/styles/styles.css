@@ -194,10 +194,12 @@ h2 {
 
 .home-image-container {
     position: relative;
+    display: flex;
+    align-items: center;
     width: 600px;
     height: 600px;
+    margin: 0 auto;
     overflow: hidden;
-    align-items: center;
     border-radius: 10px;
 }
 
@@ -236,7 +238,7 @@ h2 {
     height: 100%;
     background-color: #c4866d;
     z-index: 0;
-    box-shadow: 5px 5px 10px 10px #202808;
+    box-shadow: 4px 4px 7px 7px #202808;
 }
 
 .contact-image-container {
@@ -329,24 +331,6 @@ h2 {
 
 contactform button:hover {
     background-color: #0d1102;
-}
-
-/* Contact Page Decoration */
-
-.contact-decoration img{
-    width: 55px;
-    height: 55px;
-    object-fit: contain;
-    padding: 20px;
-}
-
-.contact-decoration {
-    width: 80px;
-    flex-shrink: 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-around;
-    align-items: center;
 }
 
 /* Responsive Styling */
