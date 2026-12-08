@@ -25,6 +25,14 @@ img {
     max-width: 100%;
     height: auto;
 }
+p {
+    font-family: "Indie Flower", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 10px;
+    line-height: 1.5;
+    color: #6a784d;
+}
 
 /* accessibility */
 
@@ -67,6 +75,7 @@ h2 {
     font-family: "Indie Flower", cursive;
     font-weight: 400;
     font-style: normal;
+    padding: 5px;
 }
 
 /* Header Styling */
@@ -133,6 +142,14 @@ h2 {
     justify-content: center;
 }
 
+.page-layout .nav-button p {
+    margin: 0;
+    color: #dec59e;
+    font-size: 18px;
+    line-height: 1.2;
+    text-align: center;
+}
+
 .nav-button img {
     width: 50px;
     height: 30px;
@@ -140,7 +157,7 @@ h2 {
 }
 
 .nav-button:hover {
-    background-color: #0d1102;
+    background-color: #c4866d;
 }
 /* Image Gallery */
 
@@ -392,6 +409,9 @@ contactform button:hover {
     .page-layout .nav-button {
         flex: 1;
         max-width: 100px;
+    }
+    .page-layout .nav-button p {
+        font-size: 14px;
     }
     h2 {
         font-size: clamp(36px, 10vw, 60px);
