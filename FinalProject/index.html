@@ -39,7 +39,21 @@
 
         <main>
             <div class="home-image-container">
+                <div class="mySlides fade">
                 <img src="images/mecollage.jpeg" alt="Art collage">
+                </div>
+                <div class="mySlides fade">
+                <img src="images/princesscollage.jpeg" alt="Princess collage">
+                </div>
+                <div class="mySlides fade">
+                <img src="images/albumcover.jpeg" alt="Leaves charcoal drawing">
+                </div>
+                <div class="mySlides fade">
+                <img src="images/kraken.jpeg" alt="Lily charcoal drawing">
+                </div>
+                <div class="mySlides fade">
+                <img src="images/sketchbookcollage.jpeg" alt="Vintage magazine collage">
+                </div>
                 <img class="home-image-overlay" src="images/icons/CloudSM.png" alt="cloud image">
                 <a href="portfolio.html" class="home-image-overlay">
                     <span class="gluten-regular">
@@ -50,9 +64,28 @@
         </main>
 
         <footer>
-            <p>&copy; 2026 Madison Daggett. All rights reserved.</p>
+            <h3 class="indie-flower-regular">&copy 2026 Madison Daggett. All rights reserved.</h3>
         </footer>
     </div>
 </div>
+<script>
+    let slideIndex = 0;
+    const slides = document.getElementsByClassName("mySlides");
+
+    function showSlides() {
+        for (let i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+        }
+
+        slideIndex++;
+        if (slideIndex > slides.length) {
+            slideIndex = 1;
+        }
+        slides[slideIndex - 1].style.display = "block";
+        setTimeout(showSlides, 3000);
+    }
+
+    showSlides();
+</script>
 </body>
 </html>
