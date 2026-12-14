@@ -227,7 +227,7 @@ h1 {
     isolation: isolate;
 }
 
-.welcome-card h2 {
+.welcome-card h1 {
     position: relative;
     z-index: 1;
     color: #cf866d;
@@ -475,7 +475,7 @@ contactform button:hover {
     }
     .home-image-container {
         width: min(900px, 100%);
-        height: max(400px, 100%);
+        height: max(500px, 100%);
     }
     .column {
         flex: 50%;
@@ -526,9 +526,28 @@ contactform button:hover {
 @media screen and (max-width: 600px) {
     .page-layout {
         grid-template-columns: 1fr;
+        grid-template-rows: auto auto minmax(0, 1fr) auto;
+        background-color: #cf866d;
     }
     .sidebar {
-        align-self: start;
+        display: contents;
+    }
+    .sidebar-logo {
+        grid-column: 1;
+        grid-row: 1;
+    }
+    .page-layout .navbar {
+        grid-column: 1;
+        grid-row: 2;
+    }
+    .page-content {
+        grid-column: 1;
+        grid-row: 3;
+        background-color: #fdfdfd;
+    }
+    .welcome-card {
+        grid-column: 1;
+        grid-row: 4;
     }
     .contact-image-container {
         height: 220px;
@@ -537,7 +556,7 @@ contactform button:hover {
         width: 64px;
         margin: 12px auto 4px;
     }
-    .about-me {
+    .welcome-card {
         margin: 12px;
     }
     .page-layout .navbar {
