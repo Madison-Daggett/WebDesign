@@ -41,6 +41,7 @@ body > hr {
     display: flex;
     flex-direction: column;
     min-width: 0;
+    background-color: #cf866d;
 }
 
 .sidebar-logo {
@@ -213,7 +214,7 @@ h1 {
     flex-direction: column;
     gap: 8px;
     min-width: 0;
-    margin: 12px 24px 10px;
+    margin: 12px 24px 1px;
     padding: 16px;
     background-color: #6a784d;
 }
@@ -261,7 +262,21 @@ h1 {
     width: 100%;
 }
 
-/* Portfolio Image Overlay */
+/* Image Overlay */
+
+.image-grid .home-image-container {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+}
+
+.image-overlay {
+    position: absolute;
+    display: flex;
+    text-decoration: none;
+    text-align: center;
+    opacity: 0;
+}
 
 .image-grid {
     display: grid;
@@ -287,17 +302,12 @@ h1 {
     border-radius: 10px;
 }
 
-.image-overlay {
-    position: absolute;
+.image-container .image-overlay {
     inset: 0;
     background: rgba(0, 0, 0, 0.65);
-    display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    text-decoration: none;
-    text-align: center;
-    opacity: 0;
     transition: opacity 0.4s ease;
 }
 
@@ -338,19 +348,14 @@ h1 {
     padding: 10px;
 }
 
-.home-image-overlay {
-    position: absolute;
+.home-image-container .image-overlay {
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    text-align: center;
-    text-decoration: none;
-    display: flex;
-    opacity: 0;
     transition: opacity 0.3s ease-in-out;
 }
 
-.home-image-container:hover .home-image-overlay {
+.home-image-container:hover .image-overlay {
     opacity: .95;
 }
 
@@ -591,24 +596,5 @@ contactform button:hover {
     }
     .contactform {
         padding: 0 20px 20px;
-    }
-}
-
-@media screen and (min-width: 601px) {
-    .home-page .page-content {
-        display: flex;
-        flex-direction: column;
-    }
-
-    .home-page main {
-        display: flex;
-        flex: 1;
-        min-height: 0;
-        margin-bottom: 10px;
-    }
-
-    .home-page .home-image-container {
-        height: 100%;
-        aspect-ratio: auto;
     }
 }
