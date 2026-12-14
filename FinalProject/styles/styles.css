@@ -70,9 +70,18 @@ footer {
     padding: 10px;
 }
 
+footer p {
+    font-family: "Indie Flower", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #6a784d;
+}
+
 /* accessibility */
 
-a:focus,
+a:focus-visible,
 button:focus,
 input:focus {
   outline: 2px solid #4a90e2;
