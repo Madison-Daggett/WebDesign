@@ -222,7 +222,7 @@ h3 {
     border-radius: 10px;
 }
 
-.about-me {
+.welcome-card {
     display: flex;
     flex-direction: column;
     gap: 8px;
@@ -232,7 +232,7 @@ h3 {
     background-color: #6a784d;
 }
 
-.about-me-heading {
+.welcome-card-heading {
     position: relative;
     display: flex;
     justify-content: center;
@@ -240,7 +240,7 @@ h3 {
     isolation: isolate;
 }
 
-.about-me h2 {
+.welcome-card h2 {
     position: relative;
     z-index: 1;
     color: #cf866d;
@@ -249,10 +249,10 @@ h3 {
     line-height: 1.1;
 }
 
-.about-me p {
+.welcome-card p {
     color: #fff;
-    font-size: 16px;
     line-height: 1.5;
+    font-size: clamp(20px, 1.6vw, 20px);
 }
 
 /* Image Gallery */
@@ -487,8 +487,8 @@ contactform button:hover {
         width: min(100px, 100%);
     }
     .home-image-container {
-        width: min(1000px, 100%);
-        height: max(500px, 100%);
+        width: min(900px, 100%);
+        height: max(400px, 100%);
     }
     .column {
         flex: 50%;
