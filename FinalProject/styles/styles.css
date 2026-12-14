@@ -406,25 +406,6 @@ p {
 
 /* Desktop */
 
-@media screen and (min-width: 601px) {
-    .home-page .page-content {
-        display: flex;
-        flex-direction: column;
-    }
-
-    .home-page main {
-        display: flex;
-        flex: 1;
-        min-height: 0;
-        margin-bottom: 1px;
-    }
-
-    .home-page .home-image-container {
-        height: 100%;
-        aspect-ratio: auto;
-    }
-}
-
 @media screen and (max-width: 1400px) {
     .home-image-container {
         width: min(900px, 100%);
@@ -444,6 +425,25 @@ p {
 }
 
 /* Tablet */
+
+@media screen and (min-width: 900px) {
+    .home-page .page-content {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .home-page main {
+        display: flex;
+        flex: 1;
+        min-height: 0;
+        margin-bottom: 1px;
+    }
+
+    .home-page .home-image-container {
+        height: 100%;
+        aspect-ratio: auto;
+    }
+}
 
 @media screen and (max-width: 1000px) {
     .contact-section {
