@@ -41,7 +41,6 @@ body > hr {
     display: flex;
     flex-direction: column;
     min-width: 0;
-    background-color: #cf866d;
 }
 
 .sidebar-logo {
@@ -214,7 +213,7 @@ h1 {
     flex-direction: column;
     gap: 8px;
     min-width: 0;
-    margin: 12px 24px 20px;
+    margin: 12px 24px 10px;
     padding: 16px;
     background-color: #6a784d;
 }
@@ -592,5 +591,24 @@ contactform button:hover {
     }
     .contactform {
         padding: 0 20px 20px;
+    }
+}
+
+@media screen and (min-width: 601px) {
+    .home-page .page-content {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .home-page main {
+        display: flex;
+        flex: 1;
+        min-height: 0;
+        margin-bottom: 10px;
+    }
+
+    .home-page .home-image-container {
+        height: 100%;
+        aspect-ratio: auto;
     }
 }
