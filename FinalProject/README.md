@@ -1,1 +1,10 @@
-I plan on continuing to develop my website for my final project- among my main goals is to create a slideshow on the home page, which will hopefully be more enticing to get people to check out my portfolio. I'd also like to add my portfolio page to my nav bar so that it's easier to access from any of my webpages. I think I will change the layout somewhat in the interest of filling up more space/ adding interest to the website. Additionally, I'd like to add more design elements to fill out the page more. It's feeling bare. I was wondering how to fix the images loading rather slowly on the portfolio pages, I'd like to fix that if possible as well. 
+## What's something new you learned while building your final site?
+I learned how to use JavaSript to create a slideshow for my home image- I had shied away from JavaScript before, but it ended up being easier than I thought! I used W3 schools as a reference for the slideshow.
+
+## How did you balance creativity and user experience while refining and polishing the final iteration?
+I simplified my page by opting out of adding too many decorations and logos- I would rather the art speak for itself. I tried to find a balance between using my own drawings for the webpage (mostly in the "icons" folder) and simplifying the page where needed. I also changed the proposed "about me" section to a "welcome" section, as I didn't want there to be so much text that it distracted from the goal of users clicking on my portfolio.
+
+## What 2 things are you most proud of related to your final project?
+I'm the most proud of my responsive layouts and the cloud image overlay on the portfolio page. These were some of my main concerns when coding my site, because I felt my original website was lacking in those departments. Both of these also took me the longest to figure out, so it felt more rewarding when they started to work the way I wanted them to.
+
+## What 2 skills did you learn over the semester that most influenced an aspect of your creative pratice?
