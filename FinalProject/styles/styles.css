@@ -8,12 +8,19 @@
 body {
     background-color: #fdfdfd;
     margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
 hr {
     border: none;
-    border-top: 1px solid #33432b;
+    border-top: 5px solid #33432b;
     margin: 20px 0;
+}
+
+body > hr {
+    margin-top: 0;
 }
 
 .mySlides {
@@ -22,8 +29,8 @@ hr {
 
 .page-layout {
     display: grid;
+    flex: 1 0 auto;
     grid-template-columns: 20% minmax(0, 1fr);
-    min-height: 100vh;
 }
 
 .page-content {
@@ -34,6 +41,7 @@ hr {
     display: flex;
     flex-direction: column;
     min-width: 0;
+    background-color: #cf866d;
 }
 
 .sidebar-logo {
@@ -222,7 +230,6 @@ h3 {
     margin: 12px 24px 20px;
     padding: 16px;
     background-color: #6a784d;
-    border-radius: 10px;
 }
 
 .about-me-heading {
@@ -236,7 +243,7 @@ h3 {
 .about-me h2 {
     position: relative;
     z-index: 1;
-    color: #c4866d;
+    color: #cf866d;
     text-shadow: 2px 2px 0px #334233;
     font-size: clamp(24px, 2.4vw, 38px);
     line-height: 1.1;
@@ -532,6 +539,9 @@ contactform button:hover {
 @media screen and (max-width: 600px) {
     .page-layout {
         grid-template-columns: 1fr;
+    }
+    .sidebar {
+        align-self: start;
     }
     .contact-image-container {
         height: 220px;
